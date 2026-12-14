@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.coreaex/namedrop",
+  "title": "Namedrop",
+  "description": "Check if ChatGPT, Perplexity, Gemini, Claude and Google AI name and cite your brand; audit pages.",
+  "websiteUrl": "https://namedrop.coreaex.com/docs/agents",
+  "repository": {
+    "url": "https://github.com/practicalseo/namedrop-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://namedrop.coreaex.com/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "version": "1.0.2",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://namedrop.coreaex.com/mcp"
+    }
+  ]
+}
