@@ -40,6 +40,9 @@ The tool list is returned after sign-in.
 | `get_page_audit` | Reads a saved audit. | Free |
 | `list_projects` | Projects and their trend. | Free |
 | `list_actions` | A project's next steps, built by fixed rules from its runs and audits, with the answers behind each. | Free |
+| `schedule_check` | Sets a finished check to run again every week or month at the repeat price, with results emailed to the person. `credits_per_run` must match the current price. | Credits per run |
+| `list_schedules` | Scheduled checks: cadence, price per run, next and last run, status. | Free |
+| `change_schedule` | Pauses, resumes (at the current price) or deletes a schedule. | Free |
 | `create_project` | Creates a project for one client or brand. | Free |
 
 Credits per answer: ChatGPT 1, Perplexity 1, Gemini 2, Claude 2, Google AI Mode 1, Google AI Overview 1. Repeat asks cost 20% less, and answers that fail are refunded. Prices can change; `get_account` always returns the current ones.
@@ -56,7 +59,7 @@ Credits per answer: ChatGPT 1, Perplexity 1, Gemini 2, Claude 2, Google AI Mode 
 
 **First check:** `get_account` → write 5 to 10 buyer questions, most without the brand name → `estimate_check_cost` (ChatGPT and Perplexity, 3 asks) → tell the person the price → `create_project` → `run_check` → `get_check` until done. Report counts with the number of answers behind them.
 
-**Weekly monitoring:** each week, `estimate_check_cost` with `rerun_of` → `rerun_check` once the person has agreed to the weekly price → report what changed, treating a one-answer move as noise. People can also schedule checks in the web app; scheduled runs show up in `list_checks`.
+**Weekly monitoring:** after a first check, `estimate_check_cost` with `rerun_of` → tell the person the price per run and per month → `schedule_check` with `credits_per_run` set to that price. Namedrop runs it and emails the results. Each week, `list_schedules` → `get_check` on the latest run → report what changed, treating a one-answer move as noise.
 
 **From results to work:** `list_actions` → read the answers behind an action with `get_answer` before recommending anything. Actions are ordered easiest first, from fixes on the brand's own pages to work that needs other sites. Marking an action done happens in the web app.
 
