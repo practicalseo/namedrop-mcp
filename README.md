@@ -7,6 +7,7 @@ This repository is the public home of the Namedrop MCP server's documentation. T
 - **Endpoint:** `https://namedrop.coreaex.com/mcp` (streamable HTTP)
 - **MCP Registry:** `com.coreaex/namedrop`
 - **Full documentation for agents:** https://namedrop.coreaex.com/docs/agents
+- **Adding Namedrop to a platform or catalog:** https://namedrop.coreaex.com/docs/integrate (listing copy, logos, sign-in details, 100 test credits on request)
 - **Plain-text summary:** https://namedrop.coreaex.com/llms.txt
 - **Product:** https://namedrop.coreaex.com
 
