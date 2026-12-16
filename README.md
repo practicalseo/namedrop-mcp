@@ -37,7 +37,7 @@ The tool list is returned after sign-in.
 | `get_answer` | The full text one engine gave for one question, with the brands named and sources cited. | Free |
 | `rerun_check` | Asks a saved check again, 20% off, and compares with the earlier run. | Credits |
 | `list_checks` | Recent checks, optionally for one project. | Free |
-| `run_page_audit` | Scores one public page out of 100 with a prioritised fix list. | 5 credits |
+| `run_page_audit` | Scores one public page out of 100 with a prioritised fix list. Pass `reaudit_of` (an earlier audit of the same page) to check a fix at the repeat price. | 5 credits, 4 again |
 | `get_page_audit` | Reads a saved audit. | Free |
 | `list_projects` | Projects and their trend. | Free |
 | `list_actions` | A project's next steps, built by fixed rules from its runs and audits, with the answers behind each. | Free |
